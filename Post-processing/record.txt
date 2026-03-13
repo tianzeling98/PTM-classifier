@@ -1,0 +1,14 @@
+-----Data process-----
+1. collect data, split train/test set and save as .mgf files.
+
+2. generate seq.txt for AlphaPeptDeep's input
+# python peptide_parser.py train_seqs.txt -o train.csv
+# python peptide_parser.py test_seqs.txt -o test.csv
+
+3. predict spectrum library using AlphaPeptDeep
+# peptdeep library 260312pxd000138.yaml
+
+4. filter low-quality spectra and save as a "xxx_filtered.mgf"
+# python filter_by_similarity.py -m raw_data.mgf -t theoretical.tsv -o high_quality_filtered.mgf --threshold 0.8
+
+----- -----
