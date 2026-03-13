@@ -1,5 +1,5 @@
 # Post-processing
-The scripts in the Post-processing directory are used for preprocessing PSM data based on AlphaPeptDeep:<br>
+The scripts in the Post-processing directory are used for post-processing PSM data based on AlphaPeptDeep:<br>
 <img width="1551" height="474" alt="image" src="https://github.com/user-attachments/assets/7dbe589c-c13f-4d0a-b00a-c9b310028830" />
 
 1. Generate AlphaPeptDeep input tables from MGF files (peptide_parser.py)<br>
